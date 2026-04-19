@@ -1,0 +1,28 @@
+# Terraform state
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Ignore tfvars except in the environments folder and its examples subfolder
+*.tfvars
+!environments/*.tfvars
+!environments/examples/*.tfvars
+
+# Lock file (generated, not committed)
+.terraform.lock.hcl
+
+# Landing Zone Library
+.alzlib
+
+# Override files (used for local testing only)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local dev
+backend_override.tf
+.terraformrc
+terraform.rc
+tfplan
